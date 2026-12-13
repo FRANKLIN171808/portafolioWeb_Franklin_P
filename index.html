@@ -3,21 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de Franklin Purihuaman: estudiante de Ingeniería de Software">
     <title>Franklin Purihuaman</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <!-- Header-->
-    <header>
-        <a class="logo" href="#inicio">Franklin Purihuaman</a>
-        <nav aria-label="Principal">
-        <ul>
-            <li><a href="#inicio" aria-current="page">Inicio</a></li>
-            <li><a href="proyectos.html">Proyectos</a></li>
-            <li><a href="#sobre-mi">Sobre mí</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
-
-           <a class="boton" href="#contacto">Contáctame</a>
+    <header class="site-header">
+        <a class="site-header__logo" href="index.html">Franklin Purihuaman</a>
+    
+        <nav class="site-nav" aria-label="Principal">
+            <ul class="site-nav__list">
+                <li><a class="site-nav__link site-nav__link--current" href="index.html" aria-current="page">Inicio</a></li>
+                <li><a class="site-nav__link" href="proyectos.html">Proyectos</a></li>
+                <li><a class="site-nav__link" href="index.html#sobre-mi">Sobre mí</a></li>
+                <li><a class="site-nav__link" href="index.html#contacto">Contacto</a></li>
+            </ul>
+    
+            <button class="btn btn--primary" type="button" data-open-contact aria-haspopup="dialog" aria-controls="contact-dialog">Contáctame</button>
         </nav>
     </header>
 
@@ -26,9 +34,11 @@
         <section class="seccion-presentacion" id="inicio" aria-labelledby="presentacion">
             <div class="presentacion-texto">
                 <h1 aria-labelledby="titulo-presentacion" id="titulo-presentacion">Hola, soy <span>Franklin Purihuaman</span></h1>
-                <p class="subtitulo">Construyo software con IA y automatizaciones</p>
+                <p class="subtitulo">Desarrollador de software</p>
                 <p>Estudiante de Ingeniería de Software en la UTP. Aprendo construyendo proyectos prácticos y me enfoco en el desarrollo de soluciones pragmáticas y eficientes </p>
-                    <div><!-- Acciones-->
+                
+                <!-- Acciones-->   
+                <div>
                         <a class="boton-ver-proyectos" href="proyectos.html">Ver Proyectos</a>
                         <a class="boton-descargar-cv" href="cv.pdf" download>Descargar CV</a>
                     </div>
@@ -70,31 +80,38 @@
         <section class="seccion-habilidades" aria-labelledby="titulo-habilidades">
             <p>HABILIDADES</p>
             <h2 id="titulo-habilidades">Lo que sé hacer</h2>
-            <p>Tecnologías y herramientas que utilizo en el desarrollo de proyectos</p>
+            <p>Tecnologías y herramientas que utilizo en mi día a día</p>
 
             <div class="rejilla-habilidades">
 
                 <article class="grupo-habilidades--programacion">
                     <h3>Programación</h3>
                     <ul>
+                        <li>HTML</li>
+                        <li>CSS & CSS TAILWIND</li>
                         <li>Java</li>
                         <li>JavaScript</li>
+                        
                     </ul>
                 </article>
     
                 <article class="grupo-habilidades--base-de-datos">
                     <h3>Base de datos</h3>
                     <ul>
-                        <li>SQL</li>
-                        <li>Modelamiento ER</li>
+                        <li>SQL Server</li>
+                        <li>Postgres SQL</li>
+                        <li>Mongo DB</li>
                     </ul>
                 </article>
     
                 <article class="grupo-habilidades--herramientas">
                     <h3>Herramientas</h3>
                     <ul>
+                        <li>Git</li>
                         <li>GitHub</li>
-                        <li>Notion</li>
+                        <li>Linea De Terminal</li>
+                        <li>Inteligencia Artificial</li>
+                        
                     </ul>
                 </article>
     
@@ -122,11 +139,12 @@
                 <article class="enfoque-automatizaciones">
                     <h3>Automatizaciones</h3>
                     <p>Procesos repetitivos convertidos en flujos que ahorran tiempo</p>
+                    <p>Enseñanza de como crear un flujo</p>
                 </article>
     
                 <article class="enfoque-datos">
                     <h3>Datos</h3>
-                    <p>Uso de base de datos para análisis descriptivo y probabilistico de información</p>
+                    <p></p>
                 </article>
 
 
@@ -138,10 +156,10 @@
         <section class="seccion-sobre-mi" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
             <p>SOBRE MÍ</p>
             <h2 id="titulo-sobre-mi">Aprendo construyendo</h2>
-            <p>Soy estudiante de Ingeniería de Software en la Universidad Tecnológica del Perú (UTP). Mi forma favorita de aprender es construir proyectos prácticos, y me interesa especialmente la inteligencia artificial y construir Software</p>
+            <p>Soy estudiante de Ingeniería de Software en la Universidad Tecnológica del Perú (UTP). Mi forma favorita de aprender es construir proyectos prácticos, y me interesa especialmente la inteligencia artificial y construir Software de calidad</p>
         
             <div class="mi-descripcion">
-                <p>Mis metas: desarrollar habilidades sólidas en IA, convertirme en un ingeniero de software muy capaz, alcanzar fluidez en inglés y, más adelante ...</p>
+                <p>Mis metas: desarrollar habilidades sólidas en IA, convertirme en un ingeniero de software muy capaz, alcanzar fluidez en inglés y, más adelante </p>
 
                 <ul>
                     <li>Software de calidad</li>
@@ -169,9 +187,44 @@
 
 
     
-    <footer>
-        <p>© 2026 Franklin Purihuaman</p>
+    <footer class="site-footer">
+        <p class="site-footer__text">© 2026 Franklin Purihuaman</p>
     </footer>
 
 </body>
+<dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title">
+    <div class="contact-dialog__panel">
+
+        <header class="contact-dialog__header">
+            <h2 class="contact-dialog__title" id="contact-dialog-title">Escríbeme</h2>
+            <button class="contact-dialog__close" type="button" data-close-contact aria-label="Cerrar diálogo">×</button>
+        </header>
+
+        <p class="contact-dialog__lead">Cuéntame en qué proyecto puedo ayudarte o podemos trabajar juntos y te responderé pronto.</p>
+
+        <form class="contact-dialog__form">
+            <div class="contact-dialog__field">
+                <label class="contact-dialog__label" for="contact-nombre">Nombre</label>
+                <input class="contact-dialog__input" id="contact-nombre" name="nombre" type="text" autocomplete="name" required>
+            </div>
+
+            <div class="contact-dialog__field">
+                <label class="contact-dialog__label" for="contact-correo">Correo</label>
+                <input class="contact-dialog__input" id="contact-correo" name="correo" type="email" autocomplete="email" required>
+            </div>
+
+            <div class="contact-dialog__field">
+                <label class="contact-dialog__label" for="contact-mensaje">Mensaje</label>
+                <textarea class="contact-dialog__textarea" id="contact-mensaje" name="mensaje" rows="5"  autocomplete="Como puedo ayudarte" required></textarea>
+            </div>
+
+            <div class="contact-dialog__actions">
+                <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+                <!-- WhatsApp: pendiente de poner el número real en href -->
+                <a class="btn btn--whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+        </form>
+
+    </div>
+</dialog>
 </html>

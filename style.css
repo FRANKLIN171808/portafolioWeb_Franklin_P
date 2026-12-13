@@ -1,0 +1,150 @@
+:root {
+  /* Paleta base */
+  --color-azul: #00439C;
+  --color-negro: #000000;
+  --color-blanco: #FFFFFF;
+
+  /* Tonos del azul que usan los degradados */
+  --color-azul-palido: #E6EEFA;
+  --color-azul-suave: #A9C5EE;
+  --color-azul-profundo: #00296A;
+  --color-azul-brillante: #0A58C2;
+
+  --font-base: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Chakra Petch", sans-serif;
+  --font-code: "JetBrains Mono", monospace;
+  --altura-header: 5.625rem;
+
+  /* Degradado claro: tarjetas de Habilidades, Enfoque, Contacto y foto de perfil */
+  --degradado-claro: linear-gradient(
+    to bottom left,
+    var(--color-blanco) 0%,
+    var(--color-azul-palido) 55%,
+    var(--color-azul-suave) 100%
+  );
+
+  /* Degradado oscuro: tarjeta de código y miniaturas de proyectos */
+  --degradado-oscuro: linear-gradient(
+    to bottom left,
+    var(--color-negro) 0%,
+    var(--color-azul-profundo) 60%,
+    var(--color-azul-brillante) 100%
+  );
+}
+
+*, ::before, ::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: var(--altura-header);
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-base);
+    color: var(--color-negro);
+}
+
+
+/*Aplicando estilos en encabezados */
+h1,
+h2,
+h3 {
+    font-family: var(--font-display);
+}
+
+code,
+kbd,
+pre,
+samp {
+    font-family: var(--font-code);
+}
+
+body > header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.625rem 1.875rem;
+    background-color: var(--color-blanco);
+    border-bottom: 0.0625rem solid var(--color-azul);
+}
+
+.logo {
+    font-size: 1.375rem;
+    font-weight: 700;
+    color: var(--color-negro);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.barra-navegacion {
+    display: contents;
+}
+
+.barra-navegacion ul {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.barra-navegacion ul a {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.375rem;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-negro);
+    text-decoration: none;
+    transition: var(--color-azul) 0.3s ease, color 0.3s ease;
+}
+
+.barra-navegacion ul a:hover {
+    color: var(--color-azul);
+}
+
+.barra-navegacion .boton {
+    padding: 1.25rem 2.25rem;
+    border-radius: 0.75rem;
+    background-color: var(--color-azul);
+    color: var(--color-blanco);
+    font-size: 1.125rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+/*Aplicando estilo al menu principal*/
+.seccion-presentacion{
+    display: flex;
+    display: flexbox;
+    flex-direction: row;
+    align-items: center;
+}
+
+.presentacion-texto {
+    margin: 10px;
+    padding: 20px;
+    width: 90%;
+    flex-grow: 1;
+    
+}
+
+.presentacion-visual {
+    position: relative;
+    margin-right: 5%;
+    padding: 10px;
+    align-items: center;
+    
+}
+
+.perfil-card{
+   white-space: nowrap;
+}

@@ -9,16 +9,18 @@
 <body>
  
     <!-- Header -->
-    <header>
-        <a class="logo" href="index.html">Franklin Purihuaman</a>
-        <nav aria-label="Principal">
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="proyectos.html" aria-current="page">Proyectos</a></li>
-                <li><a href="index.html#sobre-mi">Sobre mí</a></li>
-                <li><a href="index.html#contacto">Contacto</a></li>
+    <header class="site-header">
+        <a class="site-header__logo" href="index.html">Franklin Purihuaman</a>
+    
+        <nav class="site-nav" aria-label="Principal">
+            <ul class="site-nav__list">
+                <li><a class="site-nav__link" href="index.html">Inicio</a></li>
+                <li><a class="site-nav__link site-nav__link--current" href="proyectos.html" aria-current="page">Proyectos</a></li>
+                <li><a class="site-nav__link" href="index.html#sobre-mi">Sobre mí</a></li>
+                <li><a class="site-nav__link" href="index.html#contacto">Contacto</a></li>
             </ul>
-            <a class="boton" href="index.html#contacto">Contáctame</a>
+    
+            <button class="btn btn--primary" type="button" data-open-contact aria-haspopup="dialog" aria-controls="contact-dialog">Contáctame</button>
         </nav>
     </header>
  
@@ -47,10 +49,45 @@
     </main>
  
     <!-- Footer -->
-    <footer>
-        <p>© 2026 Franklin Purihuaman</p>
+    <footer class="site-footer">
+        <p class="site-footer__text">© 2026 Franklin Purihuaman</p>
     </footer>
  
 </body>
+<dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title">
+    <div class="contact-dialog__panel">
+
+        <header class="contact-dialog__header">
+            <h2 class="contact-dialog__title" id="contact-dialog-title">Escríbeme</h2>
+            <button class="contact-dialog__close" type="button" data-close-contact aria-label="Cerrar diálogo">×</button>
+        </header>
+
+        <p class="contact-dialog__lead">Cuéntame en qué proyecto puedo ayudarte y te responderé pronto.</p>
+
+        <form class="contact-dialog__form">
+            <div class="contact-dialog__field">
+                <label class="contact-dialog__label" for="contact-nombre">Nombre</label>
+                <input class="contact-dialog__input" id="contact-nombre" name="nombre" type="text" autocomplete="name" required>
+            </div>
+
+            <div class="contact-dialog__field">
+                <label class="contact-dialog__label" for="contact-correo">Correo</label>
+                <input class="contact-dialog__input" id="contact-correo" name="correo" type="email" autocomplete="email" required>
+            </div>
+
+            <div class="contact-dialog__field">
+                <label class="contact-dialog__label" for="contact-mensaje">Mensaje</label>
+                <textarea class="contact-dialog__textarea" id="contact-mensaje" name="mensaje" rows="5" required></textarea>
+            </div>
+
+            <div class="contact-dialog__actions">
+                <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+                <!-- WhatsApp: pendiente de poner el número real en href -->
+                <a class="btn btn--whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+        </form>
+
+    </div>
+</dialog>
 </html>
  
